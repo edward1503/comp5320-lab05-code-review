@@ -1,0 +1,42 @@
+﻿lint	Run ruff check .	2026-12-01T08:27:47.8349534Z ##[group]Run ruff check .
+lint	Run ruff check .	2026-12-01T08:27:47.8349733Z ^[[36;1mruff check .^[[0m
+lint	Run ruff check .	2026-12-01T08:27:47.8380232Z shell: /usr/bin/bash -e {0}
+lint	Run ruff check .	2026-12-01T08:27:47.8380396Z env:
+lint	Run ruff check .	2026-12-01T08:27:47.8380556Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+lint	Run ruff check .	2026-12-01T08:27:47.8380994Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+lint	Run ruff check .	2026-12-01T08:27:47.8381286Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+lint	Run ruff check .	2026-12-01T08:27:47.8381510Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+lint	Run ruff check .	2026-12-01T08:27:47.8381729Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+lint	Run ruff check .	2026-12-01T08:27:47.8381951Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+lint	Run ruff check .	2026-12-01T08:27:47.8382143Z ##[endgroup]
+lint	Run ruff check .	2026-12-01T08:27:47.8486016Z UP035 `typing.List` is deprecated, use `list` instead
+lint	Run ruff check .	2026-12-01T08:27:47.8486488Z  --> src/tasks_api/app.py:3:1
+lint	Run ruff check .	2026-12-01T08:27:47.8486766Z   |
+lint	Run ruff check .	2026-12-01T08:27:47.8487106Z 1 | """Intentionally defective Tasks API starter: repair without weakening checks."""
+lint	Run ruff check .	2026-12-01T08:27:47.8487509Z 2 |
+lint	Run ruff check .	2026-12-01T08:27:47.8487679Z 3 | from typing import List
+lint	Run ruff check .	2026-12-01T08:27:47.8487885Z   | ^^^^^^^^^^^^^^^^^^^^^^^
+lint	Run ruff check .	2026-12-01T08:27:47.8488075Z 4 |
+lint	Run ruff check .	2026-12-01T08:27:47.8488244Z 5 | from fastapi import FastAPI
+lint	Run ruff check .	2026-12-01T08:27:47.8488456Z   |
+lint	Run ruff check .	2026-12-01T08:27:47.8488545Z
+lint	Run ruff check .	2026-12-01T08:27:47.8488652Z F401 [*] `typing.List` imported but unused
+lint	Run ruff check .	2026-12-01T08:27:47.8489127Z  --> src/tasks_api/app.py:3:20
+lint	Run ruff check .	2026-12-01T08:27:47.8489334Z   |
+lint	Run ruff check .	2026-12-01T08:27:47.8489621Z 1 | """Intentionally defective Tasks API starter: repair without weakening checks."""
+lint	Run ruff check .	2026-12-01T08:27:47.8489973Z 2 |
+lint	Run ruff check .	2026-12-01T08:27:47.8490138Z 3 | from typing import List
+lint	Run ruff check .	2026-12-01T08:27:47.8490343Z   |                    ^^^^
+lint	Run ruff check .	2026-12-01T08:27:47.8490525Z 4 |
+lint	Run ruff check .	2026-12-01T08:27:47.8490691Z 5 | from fastapi import FastAPI
+lint	Run ruff check .	2026-12-01T08:27:47.8491259Z   |
+lint	Run ruff check .	2026-12-01T08:27:47.8491438Z help: Remove unused import: `typing.List`
+lint	Run ruff check .	2026-12-01T08:27:47.8491675Z   |
+lint	Run ruff check .	2026-12-01T08:27:47.8491824Z 2 |
+lint	Run ruff check .	2026-12-01T08:27:47.8491994Z   - from typing import List
+lint	Run ruff check .	2026-12-01T08:27:47.8492190Z 3 |
+lint	Run ruff check .	2026-12-01T08:27:47.8492341Z   |
+lint	Run ruff check .	2026-12-01T08:27:47.8492423Z
+lint	Run ruff check .	2026-12-01T08:27:47.8492504Z Found 2 errors.
+lint	Run ruff check .	2026-12-01T08:27:47.8492691Z [*] 1 fixable with `--fix`.
+lint	Run ruff check .	2026-12-01T08:27:47.8504491Z ##[error]Process completed with exit code 1.

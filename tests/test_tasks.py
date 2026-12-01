@@ -37,6 +37,7 @@ def test_page_zero_rejected():
         ("page=1&size=20", list(range(1, 21))),
         ("page=3&size=50", list(range(101, 121))),
         ("page=4&size=50", []),
+        ("page=100000000000000000000&size=100", []),
         ("page=120&size=1", [120]),
         ("size=100", list(range(1, 101))),
     ],

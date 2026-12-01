@@ -1,5 +1,7 @@
 ﻿# Lab 05 individual review record
 
+**Sinh viên** Nguyễn Đôn Đức · **MSSV** `V202603342`
+
 - [Open GitHub pull request #1](https://github.com/edward1503/comp5320-lab05-code-review/pull/1)
 - Reviewed implementation commit `1fccd8a8ca6a9a12fd62d968310f6eaec41ca8f9`
 - Reviewer scope: author-side checklist prepared with OpenAI Codex assistance. Independent approval is pending.

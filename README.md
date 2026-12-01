@@ -1,5 +1,7 @@
 ﻿# COMP5320 Lab 05 | Tasks API
 
+**Sinh viên** Nguyễn Đôn Đức · **MSSV** `V202603342`
+
 The pagination repair is on `lab05-pagination`. The `main` branch preserves the defective starter for comparison.
 
 ## API contract

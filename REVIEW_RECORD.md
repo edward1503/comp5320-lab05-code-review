@@ -35,7 +35,7 @@
 | Unsafe change | Impact on the evidence | Engineering repair | Preventive control |
 | --- | --- | --- | --- |
 | Skip the page-zero test | The pipeline could miss the error that turns a bad request into a response-validation failure. | Add `Query(ge=1)` and keep the active HTTP 422 regression. | Require review for new skip markers and inspect the CI test summary for unexpected skips. |
-| Lower coverage from 80% to 60% | More unexercised source can pass the policy in later changes. The baseline already had 100% coverage while all three assertions failed, so coverage also needs meaningful cases. | Keep the 80% threshold and add boundary tests that assert status and response contents. | Require approval for gate changes and keep the threshold in the required workflow. |
+| Lower coverage from 80% to 60% | More unexercised source can pass the policy in later changes. The baseline already had 100% coverage while all three starter tests failed, so coverage also needs meaningful cases. | Keep the 80% threshold and add boundary tests that assert status and response contents. | Require approval for gate changes and keep the threshold in the required workflow. |
 | Add a blanket type ignore | It suppresses the mismatch between `None` and the declared response type, hiding a failure that also affects the API. | Reject invalid parameters before selection and have the helper always return `list[Task]`. | Require strict mypy and lint blanket ignores. Review any narrowly scoped exception with supporting evidence. |
 
 ## Reflection
